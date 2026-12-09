@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
-# Fast local parity check for the runner's origin/main preflight gate
-# (alfred scripts/run-goal-stream.sh gates every dispatch on this file).
+# Fast local check: runs the project's own typecheck, lint and test scripts.
 #
 # WHAT THIS CHECKS: once package.json exists, the project's own typecheck, lint and
 # test scripts, each only if package.json defines it, and the test script always.
